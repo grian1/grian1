@@ -1,1 +1,1 @@
-![Beschreibung des Bildes](https://files.catbox.moe/yy76ck.jpg)
+![Beschreibung des Bildes](https://files.catbox.moe/ufxmjw.png)
