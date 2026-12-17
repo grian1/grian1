@@ -1,2 +1,2 @@
-![Beschreibung des Bildes](https://files.catbox.moe/ljhm06.png)
+![Beschreibung des Bildes](https://files.catbox.moe/5wsc9a.png)
 WIP
